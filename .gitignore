@@ -1,0 +1,11 @@
+data/*.db
+data/references/*
+data/queries/*
+!data/references/.gitkeep
+!data/queries/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+.env
+.idea/
+.vscode/
